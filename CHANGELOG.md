@@ -1,3 +1,15 @@
+# 📝 Journal des modifications
+
+## [2.1.0] - 2026-12-29
+
+### Ajouté
+- 🎨 README 2026 : badges shields.io, sommaire, Mermaid, bannière SVG
+- 🤖 Workflows modernisés (checkout v7, Pages récent), CI ajoutée
+- 📋 Project, agents Muse et wiki
+
+### Corrigé
+- 📝 CODEOFCONDUCT.md renommé en CODE_OF_CONDUCT.md
+
 ###### CHANGELOG.md - markdown 
 # 📜 SiteWeb 
 >La Roulotte Solidaire Toulouse

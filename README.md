@@ -1,12 +1,33 @@
-###### README.md - markdown
-###### Mise à jour majeure : GitHub Pages + SPA + design system + composants + workflow CI/CD.
+<div align="center">
 
-# 📘🌟 La Roulotte Solidaire Toulouse
-- Site Web Officiel
->Bienvenue sur le dépôt du site web officiel de La Roulotte Solidaire Toulouse, une association engagée auprès des personnes à la rue, fondée sur la bienveillance, l’écoute et l’action concrète.
--Ce site est conçu comme une Single Page Application (SPA) moderne, rapide, animée et responsive, avec un design system avancé, un mode sombre automatique, un loader animé, des modales, des toasts, et une navigation fluide.
+# 🚐 La Roulotte Solidaire Toulouse
 
----
+### 🌟 Site Web Officiel — bienveillance, écoute et action concrète
+
+[![Version](https://img.shields.io/badge/version-2.1.0-ea580c?style=for-the-badge)](https://github.com/LaRoulotteSolidaireToulouse/SiteWeb/releases)
+[![Déploiement](https://img.shields.io/github/actions/workflow/status/LaRoulotteSolidaireToulouse/SiteWeb/deploy.yml?branch=main&style=for-the-badge&label=Pages)](https://github.com/LaRoulotteSolidaireToulouse/SiteWeb/actions/workflows/deploy.yml)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](#)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#)
+[![Licence](https://img.shields.io/badge/licence-Voir%20LICENSE-green?style=for-the-badge)](LICENSE-Code)
+
+</div>
+
+## 📑 Sommaire
+
+- [🚀 Fonctionnalités principales](#-fonctionnalités-principales)
+- [📁 Structure du projet](#-structure-du-projet)
+- [🔄 Vue d’ensemble](#-vue-densemble)
+
+## 🔄 Vue d’ensemble
+
+```mermaid
+flowchart LR
+    V[🌐 Visiteur] --> P[📄 Pages SPA]
+    P --> C[🧩 Composants header/footer/modal/toast]
+    P --> S[🎨 Design system CSS]
+    P --> GH[🚀 GitHub Pages]
+```
 
 🚀 Fonctionnalités principales
 
