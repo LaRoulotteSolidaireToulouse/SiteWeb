@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#7c2d12"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs>
+<rect width="1200" height="300" fill="url(#g)"/>
+<circle cx="1050" cy="60" r="130" fill="#f97316" opacity=".25"/>
+<text x="70" y="125" font-family="Segoe UI,Arial" font-size="64" font-weight="800" fill="#fff">🚐 La Roulotte Solidaire</text>
+<text x="72" y="185" font-family="Segoe UI,Arial" font-size="32" fill="#fed7aa">Toulouse — Site Web Officiel</text>
+<text x="72" y="235" font-family="Segoe UI,Arial" font-size="22" fill="#ffedd5">Bienveillance · Écoute · Action concrète</text>
+</svg>
