@@ -1,5 +1,7 @@
 <div align="center">
 
+[![CI](https://github.com/LaRoulotteSolidaireToulouse/SiteWeb/actions/workflows/ci.yml/badge.svg)](https://github.com/LaRoulotteSolidaireToulouse/SiteWeb/actions/workflows/ci.yml)
+
 # 🚐 La Roulotte Solidaire Toulouse
 
 ### 🌟 Site Web Officiel — bienveillance, écoute et action concrète
