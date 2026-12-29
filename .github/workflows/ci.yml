@@ -1,0 +1,15 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Vérifier les fichiers essentiels
+        run: |
+          for f in README.md CHANGELOG.md assets/banner.svg pages/index.html; do test -f "$f" || exit 1; done
