@@ -83,3 +83,10 @@ function showToast(msg) {
   toast.classList.add("show");
   setTimeout(() => toast.classList.remove("show"), 3000);
 }
+
+// 🍔 Menu mobile (iOS/Android/tablette)
+document.addEventListener("click", (e) => {
+  if (e.target.id === "navToggle") {
+    document.getElementById("navMenu")?.classList.toggle("open");
+  }
+});
