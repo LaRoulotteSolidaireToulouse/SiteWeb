@@ -52,3 +52,14 @@ input,textarea,select{
 /* Respect des préférences */
 @media (prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important} }
 @media print{ body{background:#fff;color:#000} nav,button{display:none} }
+
+/* En-tête et pied de page sombres */
+.header,header,footer,.footer{background:#0d1420f2!important;color:var(--text)!important;border-bottom:1px solid var(--border)}
+.brand-text span{color:var(--text)!important}
+.brand-logo{background:linear-gradient(135deg,var(--accent),var(--accent2))!important;color:#111827!important}
+#navMenu a{color:var(--text)!important}
+.nav-toggle{background:transparent!important;color:var(--text)!important;border:1px solid var(--border)!important;min-width:44px}
+@media (max-width:860px){
+  #navMenu{display:none;flex-direction:column;width:100%}
+  #navMenu.open,#navMenu.active{display:flex}
+}
