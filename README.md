@@ -1,5 +1,6 @@
 <div align="center">
 
+[![Deploy](https://github.com/LaRoulotteSolidaireToulouse/SiteWeb/actions/workflows/deploy.yml/badge.svg)](https://github.com/LaRoulotteSolidaireToulouse/SiteWeb/actions/workflows/deploy.yml)
 [![CI](https://github.com/LaRoulotteSolidaireToulouse/SiteWeb/actions/workflows/ci.yml/badge.svg)](https://github.com/LaRoulotteSolidaireToulouse/SiteWeb/actions/workflows/ci.yml)
 
 # 🚐 La Roulotte Solidaire Toulouse
